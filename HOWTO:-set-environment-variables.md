@@ -1,4 +1,4 @@
-To set an environment variable, you'll want to add a line to your shell configuration file, usually just before calling `zoxide init`. The full list of variables is defined [here](https://github.com/ajeetdsouza/zoxide#environment-variables).
+To set an environment variable, you'll want to add a line to your shell configuration file, usually just before you [initialize `zoxide`](https://github.com/ajeetdsouza/zoxide#step-2-add-zoxide-to-your-shell). The full list of variables can be found [here](https://github.com/ajeetdsouza/zoxide#environment-variables).
 
 For example, to set a variable `_ZO_ECHO` to `1`:
 
