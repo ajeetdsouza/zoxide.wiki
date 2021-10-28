@@ -3,7 +3,7 @@ The examples below assume you want to set the `ZO_ECHO` variable to 1. The full 
 The way you set environment variables is dependent on your shell:
 
 <details>
-<summary>bash</summary>
+<summary>Bash</summary>
 
 Add this to your configuration (usually `~/.bashrc`):
 
@@ -14,7 +14,7 @@ export _ZO_ECHO='1'
 </details>
 
 <details>
-<summary>elvish</summary>
+<summary>Elvish</summary>
 
 Add this to your configuration (usually `~/.elvish/rc.elv`):
 
@@ -25,7 +25,7 @@ set E:_ZO_ECHO = '1'
 </details>
 
 <details>
-<summary>fish</summary>
+<summary>Fish</summary>
 
 Add this to your configuration (usually `~/.config/fish/config.fish`):
 
@@ -36,7 +36,7 @@ set -x _ZO_ECHO '1'
 </details>
 
 <details>
-<summary>nushell</summary>
+<summary>Nushell</summary>
 
 Add this to your configuration (find it by running `config path` in Nushell):
 
@@ -48,7 +48,7 @@ _ZO_ECHO = "1"
 </details>
 
 <details>
-<summary>powershell</summary>
+<summary>PowerShell</summary>
 
 Add this to your configuration (find it by running `echo $profile` in
 PowerShell):
@@ -60,7 +60,7 @@ $env:_ZO_ECHO = '1'
 </details>
 
 <details>
-<summary>xonsh</summary>
+<summary>Xonsh</summary>
 
 Add this to your configuration (usually `~/.xonshrc`):
 
@@ -71,7 +71,7 @@ $_ZO_ECHO = '1'
 </details>
 
 <details>
-<summary>zsh</summary>
+<summary>Zsh</summary>
 
 Add this to your configuration (usually `~/.zshrc`):
 
@@ -82,7 +82,7 @@ export _ZO_ECHO='1'
 </details>
 
 <details>
-<summary>any POSIX shell</summary>
+<summary>Any POSIX shell</summary>
 
 Add this to your configuration:
 
