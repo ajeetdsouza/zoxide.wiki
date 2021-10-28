@@ -1,52 +1,93 @@
-To set an environment variable, you'll want to add a line to your shell configuration file, just before you [initialize](https://github.com/ajeetdsouza/zoxide#step-2-add-zoxide-to-your-shell) `zoxide`. The full list of variables can be found [here](https://github.com/ajeetdsouza/zoxide#environment-variables).
+The examples below assume you want to set the `ZO_ECHO` variable to 1. The full list of variables can be found [here](https://github.com/ajeetdsouza/zoxide#environment-variables).
 
-For example, to set a variable `_ZO_ECHO` to `1`:
+The way you set environment variables is dependent on your shell:
 
-- **On `bash`:**
+<details>
+<summary>bash</summary>
 
-  ```bash
-  export _ZO_ECHO='1'
-  ```
+Add this to your configuration (usually `~/.bashrc`):
 
-- **On `elvish`:**
+```sh
+export _ZO_ECHO='1'
+```
 
-  ```elvish
-  set E:_ZO_ECHO = '1'
-  ```
+</details>
 
-- **On `fish`:**
+<details>
+<summary>elvish</summary>
 
-  ```fish
-  set -x _ZO_ECHO '1'
-  ```
+Add this to your configuration (usually `~/.elvish/rc.elv`):
 
-- **On `nushell`:**
+```sh
+set E:_ZO_ECHO = '1'
+```
 
-  ```toml
-  [env]
-  _ZO_ECHO = "1"
-  ```
+</details>
 
-- **On `powershell`:**
+<details>
+<summary>fish</summary>
 
-  ```powershell
-  $env:_ZO_ECHO = '1'
-  ```
+Add this to your configuration (usually `~/.config/fish/config.fish`):
 
-- **On `xonsh`:**
+```fish
+set -x _ZO_ECHO '1'
+```
 
-  ```xonsh
-  $_ZO_ECHO = '1'
-  ```
+</details>
 
-- **On `zsh`:**
+<details>
+<summary>nushell</summary>
 
-  ```zsh
-  export _ZO_ECHO='1'
-  ```
+Add this to your configuration (find it by running `config path` in Nushell):
 
-- On any other POSIX shell:
+```toml
+[env]
+_ZO_ECHO = "1"
+```
 
-  ```shell
-  export _ZO_ECHO='1'
-  ```
+</details>
+
+<details>
+<summary>powershell</summary>
+
+Add this to your configuration (find it by running `echo $profile` in
+PowerShell):
+
+```powershell
+$env:_ZO_ECHO = '1'
+```
+
+</details>
+
+<details>
+<summary>xonsh</summary>
+
+Add this to your configuration (usually `~/.xonshrc`):
+
+```python
+$_ZO_ECHO = '1'
+```
+
+</details>
+
+<details>
+<summary>zsh</summary>
+
+Add this to your configuration (usually `~/.zshrc`):
+
+```sh
+export _ZO_ECHO='1'
+```
+
+</details>
+
+<details>
+<summary>any POSIX shell</summary>
+
+Add this to your configuration:
+
+```sh
+export _ZO_ECHO='1'
+```
+
+</details>
