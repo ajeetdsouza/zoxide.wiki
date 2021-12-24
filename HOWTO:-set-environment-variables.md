@@ -90,4 +90,4 @@ export _ZO_ECHO='1'
 
 </details>
 
-The full list of variables can be found [here](https://github.com/ajeetdsouza/zoxide#environment-variables).
+Note that these must be set before calling `zoxide init`. The full list of variables can be found [here](https://github.com/ajeetdsouza/zoxide#environment-variables).
