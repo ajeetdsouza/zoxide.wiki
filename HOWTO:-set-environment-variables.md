@@ -1,6 +1,4 @@
-The examples below assume you want to set the `_ZO_ECHO` variable to 1. The full list of variables can be found [here](https://github.com/ajeetdsouza/zoxide#environment-variables).
-
-The way you set environment variables is dependent on your shell:
+The way you set environment variables is dependent on your shell. Assuming you want to set the `_ZO_ECHO` variable to 1:
 
 <details>
 <summary>Bash</summary>
@@ -91,3 +89,5 @@ export _ZO_ECHO='1'
 ```
 
 </details>
+
+The full list of variables can be found [here](https://github.com/ajeetdsouza/zoxide#environment-variables).
