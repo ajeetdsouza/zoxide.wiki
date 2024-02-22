@@ -1,4 +1,4 @@
-The way you set environment variables is dependent on your shell. Assuming you want to set the `_ZO_ECHO` variable to 1:
+The way you set environment variables is dependent on your shell. Assuming you want to set the `_ZO_ECHO` variable to `1`:
 
 <details>
 <summary>Bash</summary>
