@@ -15,6 +15,20 @@ export _ZO_ECHO='1'
 </details>
 
 <details>
+<summary><b>cmd.exe (with Clink)</b></summary>
+
+<blockquote>
+
+Add this to your configuration (find it by running `clink info` in cmd.exe):
+
+```batchfile
+set _ZO_ECHO=1
+```
+
+</blockquote>
+</details>
+
+<details>
 <summary><b>Elvish</b></summary>
 
 <blockquote>
@@ -115,4 +129,4 @@ export _ZO_ECHO='1'
 </details>
 
 > [!NOTE]
-> These must be set before calling `zoxide init`. The full list of variables can be found [here](https://github.com/ajeetdsouza/zoxide#environment-variables).
+> These must be set before calling `zoxide init`. The full list of configurable variables can be found [here](https://github.com/ajeetdsouza/zoxide#environment-variables).
